@@ -1,0 +1,35 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "firestore": {
+    "rules": "firebase/firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mommalife-a90aa",
+          "appId": "1:944932227933:android:d4adf4a49ca1e51e6ab6b4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mommalife-a90aa",
+          "configurations": {
+            "android": "1:944932227933:android:d4adf4a49ca1e51e6ab6b4",
+            "web": "1:944932227933:web:ddb6b23ecd6850c06ab6b4"
+          }
+        }
+      }
+    }
+  }
+}

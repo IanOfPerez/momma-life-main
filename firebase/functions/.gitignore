@@ -1,0 +1,7 @@
+node_modules/
+lib/
+.env
+*.log
+
+# Seed credentials — never commit.
+scripts/serviceAccount.json

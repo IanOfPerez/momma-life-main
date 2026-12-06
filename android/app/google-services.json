@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "944932227933",
+    "project_id": "mommalife-a90aa",
+    "storage_bucket": "mommalife-a90aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944932227933:android:d4adf4a49ca1e51e6ab6b4",
+        "android_client_info": {
+          "package_name": "com.mommalife.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMfiZYOfFi0mpSCK4a1WJZX7adYAhqr_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

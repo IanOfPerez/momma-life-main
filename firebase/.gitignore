@@ -1,0 +1,2 @@
+# Seed credentials are ignored via firebase/functions/.gitignore
+# (the seed runner lives under firebase/functions/scripts/).
